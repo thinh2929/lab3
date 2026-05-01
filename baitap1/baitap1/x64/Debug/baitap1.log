@@ -1,0 +1,3 @@
+﻿  cTamGiac.cpp
+C:\Users\Anh Thinh\Documents\university\oop\Lab3\baitap1\baitap1\cTamGiac.cpp(42,1): warning C4715: 'cTamGiac::LoaiTamGiac': not all control paths return a value
+  baitap1.vcxproj -> C:\Users\Anh Thinh\Documents\university\oop\Lab3\baitap1\x64\Debug\baitap1.exe
